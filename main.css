@@ -1,0 +1,50 @@
+.h1 {
+    text-align: center;
+    color: black;
+}
+.container {
+     border: 10px solid rgb(0, 0, 0);
+    max-width: 1200px;
+    margin: 5px auto;
+    display: flex;
+    gap: 1px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 10px;
+}
+.img {
+    width: 32%;
+    height: 200px;
+    border: 1px solid rgb(255, 0, 0);
+    background-color: rgb(255, 0, 0);
+    transition: 0.4s;
+    opacity: 0.5;
+    gap: 1px;
+}
+.rasm {
+     width: 49%;
+    height: 200px;
+    border: 1px solid rgb(255, 0, 0);
+    background-color: rgb(255, 0, 0);
+    transition: 0.4s;
+    opacity: 0.5;
+    gap: 1px;
+}
+.image {
+     width: 97%;
+    height: 200px;
+    border: 1px solid rgb(255, 0, 0);
+    background-color: rgb(255, 0, 0);
+    transition: 0.4s;
+    opacity: 0.5;
+    gap: 1px;
+}
+.img:hover {
+    opacity: 0.1;
+}
+.rasm:hover {
+    opacity: 0.1;
+}
+.image:hover {
+    opacity: 0.1;
+}
